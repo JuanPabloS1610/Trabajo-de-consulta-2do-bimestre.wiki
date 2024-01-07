@@ -50,7 +50,7 @@ Algunas características clave del patrón Observer son:
 El patrón Observer se utiliza comúnmente en la implementación de sistemas de eventos y en la construcción de interfaces de usuario, donde múltiples elementos deben reaccionar a cambios en otros elementos los cuales no necesariamente deben estar relacionados.
 En resumen, el patrón Observer proporciona una forma eficaz de mantener la consistencia entre objetos, permitiendo que varios observadores respondan dinámicamente a cambios en el estado de un sujeto sin necesidad de conocerse directamente.
 
-* VENTAJAS Y DESVENTAJAS
+## VENTAJAS Y DESVENTAJAS
 
 ### VENTAJAS
 
