@@ -10,6 +10,8 @@ La programación reactiva se utiliza comúnmente en el desarrollo de aplicacione
 
 Un concepto clave en la programación reactiva es el uso de flujos de datos (streams) para representar y gestionar secuencias de eventos. Esto facilita la composición y manipulación de eventos, permitiendo construir sistemas más robustos y escalables.
 
+Un claro ejemplo de como se usa la programación reactiva es la aplicación de Netflix. Netflix es una plataforma que ofrece contenido de entretenimiento para los usuarios como series y peliculas, en el caso de esta plataforma, usa programación reactiva al momento de cambiar la resolución de una pelicula al moemnto de mejorar el internet del dispositivo, el dato observable en este caso seria la calidad del internet del dispositivo, luego los resultados de esos datos se envian de un operador a otro y al final el observer reacciona a esos datos cambiando la calidad del video en base al internet del dispositivo.
+
 ## MANIFIESTO REACTIVO
 
 Se denomina "Reactivo" a algo que reaccióna gracias a estimulos o cambios en su entorno. Esto ofrece flexibilidad y eficiencia en los resultados que se esten esperando. 
